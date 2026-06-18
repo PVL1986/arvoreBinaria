@@ -1,0 +1,495 @@
+SDR Creating Date/Time 9/24/2024 6:12:41 PM UTC
+Order Production Level: Production
+HW snum 1000 - - NOT_SI
+HW lang BR BR
+HW destination BR
+SW odm_package IMAGEGROUP01 WT4 ENG OSVERSION01
+SW odm_image_name btoapp64177_04A301.img
+[SDR2SrvXlate-Fake-Audit] BP WT4 0/JRV1D
+[SDR2SrvXlate-Fake-Audit] BP WINDOWSOS 0/JRV1D
+[SDR2SrvXlate-Fake-Audit] BP TITAN 0/JRV1D
+[SDR2SrvXlate-Fake-Audit] BP RCVRYIMG 0/G08KV
+[SDR2SrvXlate-Fake-Audit] BP PREPACK 0/JRV1D
+[SDR2SrvXlate-Fake-Audit] BP OSL-ENG 0/JRV1D
+[SDR2SrvXlate-Fake-Audit] BP MUI 0/J471G 0/JRV1D
+[SDR2SrvXlate-Fake-Audit] BP FIST 0/57154
+[SDR2SrvXlate-Fake-Audit] BP 64BIT 0/JRV1D
+BP WT4 0/JRV1D
+BP WINDOWSOS 0/JRV1D
+BP TITAN 0/JRV1D
+BP RCVRYIMG 0/G08KV
+BP PREPACK 0/JRV1D
+BP OSL-ENG 0/JRV1D
+BP MUI 0/J471G 0/JRV1D
+BP FIST 0/57154
+BP 64BIT 0/JRV1D
+rem titan DISKPREP 
+SI sw  JRV1D SRV,OS,W11,MUI,BP/E/F/S
+rem titan PREPUP 
+rem titan EBTS 
+SI sw  J471G SRV,OS,MUI,INSTALLER
+SI sw  T2673 SRV,OS,OCA-MARKER
+SI sw  TWY6V SRV,OS,DISABLEPEP,PPKG
+SI sw  N6RX7 SRV,SCPC,CHECK
+SI sw  WHGX5 SRV,ENABLE,VBS-HVCI
+SI sw  1WMF4 SRV,OS,DOTNET,INSTALLER,WIN
+SI sw  M34D8 SRV,SW,DOLBY,AUDIO,CODEC
+SI sw  07HF9 SRV,DRVR,ESTR,XLOB
+SI sw  WXM2C SRV,BIOS RECOVERY 2
+SI sw  334CH SRV,SW,APP,SACLIENT
+SI sw  PJ9Y3 SRV,HTML,WRLES,INTEL,AX210
+SI sw  RHW13 SRV,SW,TD
+SI sw  JRR61 SRV,DRVR,CHIPSET,SFF,7020
+SI sw  97YDF SRV,DRVR,SER IO,SFF/MT,7020
+SI sw  9WK8Y SRV,SW,ME16P1,VENICE MLK
+SI sw  DW5TF SRV,DRVR,REALTEK,AUD,SFF,7020
+SI sw  W7WX5 SRV,DRVR,WRLES,M2,AX210,VNCMLK
+SI sw  2CV46 SRV,DRVR,IGFX,DCH,SFF,7020
+SI sw  XGC6N SRV,DRVR,WRLES,BT,AX210,VNCMLK
+SI sw  9YKJX SRV,DRVR,INTEL,LOM,SFF,7020
+SI sw  PW53G SRV,DRVR,INTEL,IRST,7020
+SI sw  97K99 SRV,DRVR,HID,INTEL,SFF,7020
+SI sw  7JFF8 SRV,DRVR,INTEL,IPF,SFF,7020
+SI sw  86RP7 SRV,APP,WDT,UWP,D13.5
+SI sw  3JH3P SRV,DRVR,DELL,TIMER,D13.5
+rem skip titan MONITOR 
+rem titan BASE10 
+SI sw  YR2T2 SRV,SW,CRRS,MUI
+SI sw  7M1KY SRV,SW,OFFICE,OPK
+SI sw  CPWK1 SRV,SW,DCU,APP,UWP
+SI sw  0GRTY SRV,SW,EXCAL,WIN-CMPNT,CMRCL
+SI sw  G08KV SRV,SW,EXCAL-SOS/DDRE,BASE,CMR
+SI sw  NRGNR SRV,SW,APP,STD,DO
+SI sw  NGC17 SRV,WINDOWS,REG,PWR
+SI sw  5R4X8 SRV,SW,JUMPSTART,W11
+SI sw  57154 SRV,SW,FIST
+[SDR2SrvXlate-Fake-Audit] SI sw  GFGV0 SRV,SW,DCU,APP
+HW model OPTIPLEX_SFF_7020 IRAVPR_ZYX_FSS SFF_Low OPTIPLEX
+INFO 4564U INFO,SW,DEFAULT,FAT32
+INFO 0GX0T INFO,RYLTY,INSYDE,AGS,BIOS,DT
+INFO 74FPM INFO,MEM,OPTIMIZED
+INFO 5XG5H INFO,LBL,PKG,POD,UKCA
+INFO 8564U INFO,SW,DEFAULT,NTFS
+INFO 83F5D INFO,IRST,META-PTN,5M
+INFO J8PH2 INFO,CHAIN,CUSTODY
+INFO Y9M9T INFO,NVME ON ZOOM NOT IN RAID
+INFO 4P9FX INFO,HASH,BIOS
+INFO H82C5 INFO,HASH,ENABLE,VERIFY,RGD
+INFO XPRGW INFO,UEFI-CL3
+INFO XP9T9 INFO,BOOT,CNTNR,GPT
+INFO GHVV5 INFO,SW,MS,SCPC,CHECK,TXT
+INFO 7RXM1 INFO,ESP-ADDR,100
+INFO 6FDWG INFO,VBS-HVCI,8GB,MIN,REQ
+INFO HP6JJ INFO,WIN,ADCNTDSTBY,ACMODE
+INFO G05NM INFO,ADVANCED,FPWS
+INFO 1GW2R INFO,SWSI,DT,STD,SFF,OPTI,7020
+INFO W21JJ INFO,GNRC,OEM,TRACKING,PN
+INFO TR2C9 INFO,RYLTY,SI,TPM-MIDDLEWARE
+INFO MC800 INFO,INTRUSION SWITCH ON
+INFO W21JJ INFO,GNRC,OEM,TRACKING,PN
+INFO 864KE INFO,PLACEHOLDER,PIECE-PART
+INFO W21JJ INFO,GNRC,OEM,TRACKING,PN
+INFO 864KE INFO,PLACEHOLDER,PIECE-PART
+INFO W21JJ INFO,GNRC,OEM,TRACKING,PN
+INFO 2CVKK INFO,NO,UPC,LBL
+INFO 2HMFM INFO,C DRIVE,PCIESSD
+INFO 01N0T INFO,NO 2ND HDD
+INFO 01N0T INFO,NO 2ND HDD
+INFO 4973H INFO,INTG,GRAPHICS
+INFO W21JJ INFO,GNRC,OEM,TRACKING,PN
+INFO W21JJ INFO,GNRC,OEM,TRACKING,PN
+INFO RJ3JJ INFO,NO STAND
+INFO W21JJ INFO,GNRC,OEM,TRACKING,PN
+INFO V253X INFO,WINDOWS,11
+INFO 16F8V INFO,RYLTY,W11,DOLBY51,CODEC
+INFO G424J INFO,XTRA-LANG@V,FR
+INFO 1037M INFO,XTRA-LANG@V,BPOR
+INFO G174J INFO,XTRA-LANG@V,ENG
+INFO 0616F INFO,BOOT,GPT,OVERRIDE
+INFO C858J INFO,XTRA-LANG@V,SPN
+INFO V253X INFO,WINDOWS,11
+INFO XP9T9 INFO,BOOT,CNTNR,GPT
+INFO X0601 INFO,BYPS,UPTN
+INFO GMFF7 INFO,WIN,PRO
+INFO 864KE INFO,PLACEHOLDER,PIECE-PART
+INFO NTHW5 INFO,RYLTY,ME,DISABLE,VENICE M
+INFO MDK25 INFO,MGMT,INTEL,ME,DISABLE
+INFO 864KE INFO,PLACEHOLDER,PIECE-PART
+INFO 44M13 INFO,.NET@V,60000,WINDOWS
+INFO C2N45 INFO,SW,CRRS,UPDATE
+INFO 9WV3G INFO,.NET@V,35000,SP1
+INFO M3C3H INFO,RYLTY,WAVES-MAXX,AUD,PRO
+INFO D3P6N INFO,RYLTY,DTD,COMMERCIAL
+INFO FXDNV INFO,RYLTY,INTEL,ICPS
+INFO T5D0W INFO,NO ANTI-VIRUS SW
+INFO HR8X9 INFO,WINRE-ADDR,3,GB-PTN
+INFO 17YRP INFO,INBOUND,IN RGN MFG,DT
+INFO W21JJ INFO,GNRC,OEM,TRACKING,PN
+INFO W21JJ INFO,GNRC,OEM,TRACKING,PN
+<!-- below is a copy of GCF file -->
+<?xml version="1.0" encoding="UTF-8"?>
+<GCF>
+  <DATACONTAINERS>
+<CONTAINER name="systemheader" type="xml" version="1.0.0.23">
+  <HEADERATTRIBUTES>
+    <ATTRIBUTE name="lang" value="BR"/>
+    <ATTRIBUTE name="destination" value="BR"/>
+    <ATTRIBUTE name="siaccount" value=""/>
+    <ATTRIBUTE name="model" value="OPTIPLEX_SFF_7020"/>
+    <ATTRIBUTE name="family" value="IRAVPR_ZYX_FSS"/>
+    <ATTRIBUTE name="chassis" value="SFF_Low"/>
+    <ATTRIBUTE name="lob" value="OPTIPLEX"/>
+  </HEADERATTRIBUTES>
+</CONTAINER>
+
+<CONTAINER name="memoryconfiguration" type="xml" version="1.0.0.23">
+  <DIMMS imageAddress="" imageID="">
+    <DIMM>
+      <ATTRIBUTE key="index" value="0"/>
+      <ATTRIBUTE key="partNumber" value="4N59R"/>
+      <ATTRIBUTE key="riser" value=""/>
+      <ATTRIBUTE key="riserslot" value="A1"/>
+      <ATTRIBUTE key="error_handling" value="NONE"/>
+      <ATTRIBUTE key="memory_rank" value="SR"/>
+      <ATTRIBUTE key="memory_type" value="UDIMM"/>
+      <ATTRIBUTE key="memory_width" value="16"/>
+      <ATTRIBUTE key="package_type" value="DIMM"/>
+      <ATTRIBUTE key="size(MB)" value="16384"/>
+      <ATTRIBUTE key="speed(MHz)" value="5600"/>
+      <ATTRIBUTE key="sdrType" value="system_memory_module"/>
+    </DIMM>
+    <DIMM>
+      <ATTRIBUTE key="index" value="1"/>
+      <ATTRIBUTE key="partNumber" value="4N59R"/>
+      <ATTRIBUTE key="riser" value=""/>
+      <ATTRIBUTE key="riserslot" value="A2"/>
+      <ATTRIBUTE key="error_handling" value="NONE"/>
+      <ATTRIBUTE key="memory_rank" value="SR"/>
+      <ATTRIBUTE key="memory_type" value="UDIMM"/>
+      <ATTRIBUTE key="memory_width" value="16"/>
+      <ATTRIBUTE key="package_type" value="DIMM"/>
+      <ATTRIBUTE key="size(MB)" value="16384"/>
+      <ATTRIBUTE key="speed(MHz)" value="5600"/>
+      <ATTRIBUTE key="sdrType" value="system_memory_module"/>
+    </DIMM>
+  </DIMMS>
+</CONTAINER>
+
+<CONTAINER name="driveconfiguration" type="xml" version="1.0.0.23">
+  <CONTROLLERS imageAddress="" imageID="">
+    <CONTROLLER boot_controller="yes" partNumber="" controller_token="PCIE_4CH">
+      <DRIVES>
+        <DRIVE>
+          <ATTRIBUTE key="boot_drive" value="yes"/>
+          <ATTRIBUTE key="partNumber" value="1VFTM"/>
+          <ATTRIBUTE key="driveChannelId" value="0:2"/>
+          <ATTRIBUTE key="capacity(MB)" value="256000"/>
+          <ATTRIBUTE key="interface" value="PCIE"/>
+          <ATTRIBUTE key="sdrType" value="hard_drive(nvme_m2_P32)"/>
+        </DRIVE>
+      </DRIVES>
+      <RAID_CONTAINERS/>
+      <SPARES/>
+    </CONTROLLER>
+    <CONTROLLER boot_controller="no" partNumber="" controller_token="SERIAL_6CH">
+      <DRIVES/>
+      <RAID_CONTAINERS/>
+      <SPARES/>
+    </CONTROLLER>
+  </CONTROLLERS>
+</CONTAINER>
+
+<CONTAINER name="partsdata" type="xml" version="1.0.0.23">
+  <PARTS MFG_CONFIGID="jaCN8alfEir6Fs7k3cpq">
+    <PART partNumber="NN02N" description="BASE,SFF,LOW,OPTI,7020,BTX" partType="OTHER" sdrType="base">
+      <ATTRIBUTES>
+        <ATTRIBUTE key="1st_embedded_network_model" value="i219-LM"/>
+        <ATTRIBUTE key="1st_embedded_network_vendor" value="INTEL"/>
+        <ATTRIBUTE key="chassis_type" value="SFF_Low"/>
+        <ATTRIBUTE key="dell_model_name" value="OPTIPLEX_SFF_7020"/>
+        <ATTRIBUTE key="embedded_sound_model" value="ALC3204"/>
+        <ATTRIBUTE key="embedded_sound_vendor" value="REALTEK"/>
+        <ATTRIBUTE key="family" value="IRAVPR_ZYX_FSS"/>
+        <ATTRIBUTE key="memory_layout_scheme" value="NONE"/>
+        <ATTRIBUTE key="number_of_memory_slots" value="2"/>
+        <ATTRIBUTE key="number_of_parallel_ports" value="0"/>
+        <ATTRIBUTE key="number_of_prepopulated_sockets" value="0"/>
+        <ATTRIBUTE key="number_of_processor_sockets" value="1"/>
+        <ATTRIBUTE key="number_of_serial_ports" value="1"/>
+        <ATTRIBUTE key="NVMe_M2_BOOT_CHANNEL_ID" value="0:28:4, M.2 PCIe SSD-0; Glacier, 0:28:4, M.2 PCIe SSD-0"/>
+        <ATTRIBUTE key="SATA_BOOT_CHANNEL_ID" value="0:4, SATA-0"/>
+      </ATTRIBUTES>
+      <EMBEDDED_PARTS>
+        <EMBEDDED_PART sdrType="embedded_drive_controller">
+          <ATTRIBUTES>
+            <ATTRIBUTE key="controller_token" value="SERIAL_6CH"/>
+            <ATTRIBUTE key="interface" value="SERIAL"/>
+          </ATTRIBUTES>
+        </EMBEDDED_PART>
+        <EMBEDDED_PART sdrType="embedded_drive_controller">
+          <ATTRIBUTES>
+            <ATTRIBUTE key="controller_token" value="PCIE_4CH"/>
+            <ATTRIBUTE key="interface" value="PCIE"/>
+          </ATTRIBUTES>
+        </EMBEDDED_PART>
+      </EMBEDDED_PARTS>
+    </PART>
+    <PART partNumber="4564U" description="INFO,SW,DEFAULT,FAT32" partType="INFO" sdrType=""/>
+    <PART partNumber="T845M" description="INSTR,TRIG,SVC TAG" partType="OTHER" sdrType=""/>
+    <PART partNumber="0GX0T" description="INFO,RYLTY,INSYDE,AGS,BIOS,DT" partType="INFO" sdrType=""/>
+    <PART partNumber="74FPM" description="INFO,MEM,OPTIMIZED" partType="INFO" sdrType="memory_population_mode">
+      <ATTRIBUTES>
+        <ATTRIBUTE key="population_mode" value="Optimized"/>
+      </ATTRIBUTES>
+    </PART>
+    <PART partNumber="5XG5H" description="INFO,LBL,PKG,POD,UKCA" partType="INFO" sdrType=""/>
+    <PART partNumber="8564U" description="INFO,SW,DEFAULT,NTFS" partType="INFO" sdrType=""/>
+    <PART partNumber="83F5D" description="INFO,IRST,META-PTN,5M" partType="INFO" sdrType=""/>
+    <PART partNumber="J8PH2" description="INFO,CHAIN,CUSTODY" partType="INFO" sdrType=""/>
+    <PART partNumber="Y9M9T" description="INFO,NVME ON ZOOM NOT IN RAID" partType="INFO" sdrType=""/>
+    <PART partNumber="4P9FX" description="INFO,HASH,BIOS" partType="INFO" sdrType=""/>
+    <PART partNumber="H82C5" description="INFO,HASH,ENABLE,VERIFY,RGD" partType="INFO" sdrType=""/>
+    <PART partNumber="XPRGW" description="INFO,UEFI-CL3" partType="INFO" sdrType=""/>
+    <PART partNumber="XP9T9" description="INFO,BOOT,CNTNR,GPT" partType="INFO" sdrType=""/>
+    <PART partNumber="N6RX7" description="SRV,SCPC,CHECK" partType="SRV" sdrType=""/>
+    <PART partNumber="97K99" description="SRV,DRVR,HID,INTEL,SFF,7020" partType="SRV" sdrType=""/>
+    <PART partNumber="9YKJX" description="SRV,DRVR,INTEL,LOM,SFF,7020" partType="SRV" sdrType=""/>
+    <PART partNumber="DW5TF" description="SRV,DRVR,REALTEK,AUD,SFF,7020" partType="SRV" sdrType=""/>
+    <PART partNumber="TWY6V" description="SRV,OS,DISABLEPEP,PPKG" partType="SRV" sdrType=""/>
+    <PART partNumber="97YDF" description="SRV,DRVR,SER IO,SFF/MT,7020" partType="SRV" sdrType=""/>
+    <PART partNumber="2CV46" description="SRV,DRVR,IGFX,DCH,SFF,7020" partType="SRV" sdrType=""/>
+    <PART partNumber="GHVV5" description="INFO,SW,MS,SCPC,CHECK,TXT" partType="INFO" sdrType=""/>
+    <PART partNumber="7JFF8" description="SRV,DRVR,INTEL,IPF,SFF,7020" partType="SRV" sdrType=""/>
+    <PART partNumber="7RXM1" description="INFO,ESP-ADDR,100" partType="INFO" sdrType=""/>
+    <PART partNumber="WXM2C" description="SRV,BIOS RECOVERY 2" partType="SRV" sdrType=""/>
+    <PART partNumber="WHGX5" description="SRV,ENABLE,VBS-HVCI" partType="SRV" sdrType=""/>
+    <PART partNumber="6FDWG" description="INFO,VBS-HVCI,8GB,MIN,REQ" partType="INFO" sdrType=""/>
+    <PART partNumber="57154" description="SRV,SW,FIST" partType="SRV" sdrType=""/>
+    <PART partNumber="JRR61" description="SRV,DRVR,CHIPSET,SFF,7020" partType="SRV" sdrType=""/>
+    <PART partNumber="WH6NW" description="SRV,DRVR,LINUX,D13.5" partType="SRV" sdrType=""/>
+    <PART partNumber="HP6JJ" description="INFO,WIN,ADCNTDSTBY,ACMODE" partType="INFO" sdrType=""/>
+    <PART partNumber="G05NM" description="INFO,ADVANCED,FPWS" partType="INFO" sdrType=""/>
+    <PART partNumber="1GW2R" description="INFO,SWSI,DT,STD,SFF,OPTI,7020" partType="INFO" sdrType=""/>
+    <PART partNumber="NTYW0" description="LBL,SVC TAG,BLANK,AQ,DT/NB" partType="OTHER" sdrType=""/>
+    <PART partNumber="KHCK5" description="MOD,INFO,GNRC" partType="OTHER" sdrType=""/>
+    <PART partNumber="W21JJ" description="INFO,GNRC,OEM,TRACKING,PN" partType="INFO" sdrType=""/>
+    <PART partNumber="80PHW" description="MOD,INFO,RYLTY,TPM" partType="OTHER" sdrType=""/>
+    <PART partNumber="TR2C9" description="INFO,RYLTY,SI,TPM-MIDDLEWARE" partType="INFO" sdrType=""/>
+    <PART partNumber="V8V40" description="MOD,CHAS,7020SFL,300,BCCLCL,RC" partType="OTHER" sdrType=""/>
+    <PART partNumber="3DGWW" description="SCR,6-32X1/4,HX,TF,ZPS,TRI-PT2" partType="OTHER" sdrType=""/>
+    <PART partNumber="3DGWW" description="SCR,6-32X1/4,HX,TF,ZPS,TRI-PT2" partType="OTHER" sdrType=""/>
+    <PART partNumber="3DGWW" description="SCR,6-32X1/4,HX,TF,ZPS,TRI-PT2" partType="OTHER" sdrType=""/>
+    <PART partNumber="3DGWW" description="SCR,6-32X1/4,HX,TF,ZPS,TRI-PT2" partType="OTHER" sdrType=""/>
+    <PART partNumber="3DGWW" description="SCR,6-32X1/4,HX,TF,ZPS,TRI-PT2" partType="OTHER" sdrType=""/>
+    <PART partNumber="3DGWW" description="SCR,6-32X1/4,HX,TF,ZPS,TRI-PT2" partType="OTHER" sdrType=""/>
+    <PART partNumber="3DGWW" description="SCR,6-32X1/4,HX,TF,ZPS,TRI-PT2" partType="OTHER" sdrType=""/>
+    <PART partNumber="KVH0J" description="ASSY,CHAS,7020SFL,300W,BCC,RC" partType="OTHER" sdrType=""/>
+    <PART partNumber="MC800" description="INFO,INTRUSION SWITCH ON" partType="INFO" sdrType=""/>
+    <PART partNumber="2W8F2" description="PWA,PLN,SFF,L,7020,BCCLCL" partType="OTHER" sdrType=""/>
+    <PART partNumber="81CF9" description="NUT,M2,CRD,SFF,D10/P10" partType="OTHER" sdrType=""/>
+    <PART partNumber="HMF8M" description="MOD,PRC,ADS,I5-12500,65W,60" partType="OTHER" sdrType=""/>
+    <PART partNumber="2G6VY" description="PRC,ADS,I5-12500,3.0,65,60" partType="OTHER" sdrType="processor">
+      <ATTRIBUTES>
+        <ATTRIBUTE key="cpu_name" value="I5-12500"/>
+        <ATTRIBUTE key="ECC_MEMORY_SUPPORTED" value="YES"/>
+        <ATTRIBUTE key="extension" value="64"/>
+        <ATTRIBUTE key="integrated_gpu" value="YES"/>
+        <ATTRIBUTE key="L2_cache_size(K)" value="6144"/>
+        <ATTRIBUTE key="L3_cache_size(K)" value="18432"/>
+        <ATTRIBUTE key="memory_speed" value="4800"/>
+        <ATTRIBUTE key="number_of_cores" value="6"/>
+        <ATTRIBUTE key="processor_family" value="Alder Lake-S"/>
+        <ATTRIBUTE key="processor_speed(MHz)" value="3000"/>
+        <ATTRIBUTE key="qpi_speed/front_bus_speed(MHz)" value="4800"/>
+        <ATTRIBUTE key="socket_type" value="R"/>
+        <ATTRIBUTE key="SpeedStep_support" value="YES"/>
+        <ATTRIBUTE key="VPRO_SUPPORTED" value="YES"/>
+      </ATTRIBUTES>
+    </PART>
+    <PART partNumber="RX98T" description="MOD,GDE,PROD,MUI,SERI,BCC" partType="OTHER" sdrType=""/>
+    <PART partNumber="F3G71" description="GDE,PROD,MUI,SERI,BCC" partType="OTHER" sdrType=""/>
+    <PART partNumber="KHCK5" description="MOD,INFO,GNRC" partType="OTHER" sdrType=""/>
+    <PART partNumber="W21JJ" description="INFO,GNRC,OEM,TRACKING,PN" partType="INFO" sdrType=""/>
+    <PART partNumber="2MF4F" description="MOD,SHP MTL,D10D11,SFF,BCC" partType="OTHER" sdrType=""/>
+    <PART partNumber="Y2YJK" description="SHP MTL,BOX,RSC,487X394X264" partType="OTHER" sdrType=""/>
+    <PART partNumber="3CV45" description="SHP MTL,ACC,BOX,475X376X70,WW" partType="OTHER" sdrType=""/>
+    <PART partNumber="X8F3V" description="SHP MTL,CSHN,EPE,SYSM,D7,SFF" partType="OTHER" sdrType=""/>
+    <PART partNumber="X8F3V" description="SHP MTL,CSHN,EPE,SYSM,D7,SFF" partType="OTHER" sdrType=""/>
+    <PART partNumber="9J87Y" description="MOD,LBL,INTEL,CI5,1112,SMALL" partType="OTHER" sdrType=""/>
+    <PART partNumber="FKG5N" description="LBL,INTEL,CI5,1112,SMALL" partType="OTHER" sdrType=""/>
+    <PART partNumber="TM2RN" description="MOD,PLCMT,QSG,7020,SFF,WW,L" partType="OTHER" sdrType=""/>
+    <PART partNumber="TKCT7" description="PLCMT,QSG,OPTIPLEX,7020 SFF,WW" partType="OTHER" sdrType=""/>
+    <PART partNumber="4YT1V" description="MOD,INSTR,PB,NTRSN-ALL,LOW,BCC" partType="OTHER" sdrType=""/>
+    <PART partNumber="864KE" description="INFO,PLACEHOLDER,PIECE-PART" partType="INFO" sdrType=""/>
+    <PART partNumber="GDM8Y" description="MOD,DIMM,32G,2X16,5600,DDR5,NU" partType="OTHER" sdrType=""/>
+    <PART partNumber="4N59R" description="DIMM,16GB,5600,1R,16G,DDR5,NU" partType="OTHER" sdrType="system_memory_module">
+      <ATTRIBUTES>
+        <ATTRIBUTE key="error_handling" value="NONE"/>
+        <ATTRIBUTE key="memory_rank" value="SR"/>
+        <ATTRIBUTE key="memory_type" value="UDIMM"/>
+        <ATTRIBUTE key="memory_width" value="16"/>
+        <ATTRIBUTE key="package_type" value="DIMM"/>
+        <ATTRIBUTE key="size(MB)" value="16384"/>
+        <ATTRIBUTE key="speed(MHz)" value="5600"/>
+      </ATTRIBUTES>
+    </PART>
+    <PART partNumber="4N59R" description="DIMM,16GB,5600,1R,16G,DDR5,NU" partType="OTHER" sdrType="system_memory_module">
+      <ATTRIBUTES>
+        <ATTRIBUTE key="error_handling" value="NONE"/>
+        <ATTRIBUTE key="memory_rank" value="SR"/>
+        <ATTRIBUTE key="memory_type" value="UDIMM"/>
+        <ATTRIBUTE key="memory_width" value="16"/>
+        <ATTRIBUTE key="package_type" value="DIMM"/>
+        <ATTRIBUTE key="size(MB)" value="16384"/>
+        <ATTRIBUTE key="speed(MHz)" value="5600"/>
+      </ATTRIBUTES>
+    </PART>
+    <PART partNumber="KHCK5" description="MOD,INFO,GNRC" partType="OTHER" sdrType=""/>
+    <PART partNumber="W21JJ" description="INFO,GNRC,OEM,TRACKING,PN" partType="INFO" sdrType=""/>
+    <PART partNumber="29WKG" description="MOD,INFO,EPEAT,GOLD" partType="OTHER" sdrType=""/>
+    <PART partNumber="864KE" description="INFO,PLACEHOLDER,PIECE-PART" partType="INFO" sdrType=""/>
+    <PART partNumber="8M3FM" description="MOD-SRV,WDT,TIMER,D13.5" partType="OTHER" sdrType=""/>
+    <PART partNumber="3JH3P" description="SRV,DRVR,DELL,TIMER,D13.5" partType="SRV" sdrType=""/>
+    <PART partNumber="86RP7" description="SRV,APP,WDT,UWP,D13.5" partType="SRV" sdrType=""/>
+    <PART partNumber="KHCK5" description="MOD,INFO,GNRC" partType="OTHER" sdrType=""/>
+    <PART partNumber="W21JJ" description="INFO,GNRC,OEM,TRACKING,PN" partType="INFO" sdrType=""/>
+    <PART partNumber="P1VMW" description="MOD-SRV,DRVR,E-STAR,XLOB" partType="OTHER" sdrType=""/>
+    <PART partNumber="07HF9" description="SRV,DRVR,ESTR,XLOB" partType="SRV" sdrType=""/>
+    <PART partNumber="P187X" description="SHIP,LBL,BRCD,BOX,OPTI,BCC" partType="OTHER" sdrType=""/>
+    <PART partNumber="T0F0N" description="PAD,RECICABLE,MSE,BCC,X-LOB" partType="OTHER" sdrType=""/>
+    <PART partNumber="NGNXJ" description="LBL,POD,80X110,BIZ,DT,NB" partType="OTHER" sdrType=""/>
+    <PART partNumber="G5Y34" description="MOD,INFO,NO,UPC,LBL" partType="OTHER" sdrType=""/>
+    <PART partNumber="2CVKK" description="INFO,NO,UPC,LBL" partType="INFO" sdrType=""/>
+    <PART partNumber="V6T0K" description="MOD,LBL,REG,RFID,PPB,BCC" partType="OTHER" sdrType=""/>
+    <PART partNumber="XPRWG" description="LBL,STD,NBK,RFID,PPB,BCC" partType="OTHER" sdrType=""/>
+    <PART partNumber="XCP5T" description="MOD,LBL,NTWK,AX210,BCC,M.2" partType="OTHER" sdrType=""/>
+    <PART partNumber="G2T2G" description="LBL,REG,WRLES,AX210,BCC,M.2" partType="OTHER" sdrType=""/>
+    <PART partNumber="36VF8" description="MOD,LBL,REG,SFL,BCC,300W,7020" partType="OTHER" sdrType=""/>
+    <PART partNumber="P1NP3" description="LBL,REG,SF,L,BCC,300W,7020" partType="OTHER" sdrType=""/>
+    <PART partNumber="MVM6C" description="MOD,SSDR,256,P44,30S3,41C3,BLN" partType="OTHER" sdrType=""/>
+    <PART partNumber="1VFTM" description="SSDR,256,P44,30S3,41C3,BCLN" partType="OTHER" sdrType="hard_drive(nvme_m2_P32)">
+      <ATTRIBUTES>
+        <ATTRIBUTE key="capacity(MB)" value="256000"/>
+        <ATTRIBUTE key="interface" value="PCIE"/>
+      </ATTRIBUTES>
+    </PART>
+    <PART partNumber="2HMFM" description="INFO,C DRIVE,PCIESSD" partType="INFO" sdrType=""/>
+    <PART partNumber="FKHGT" description="MOD,INFO,NO 2ND HDD" partType="OTHER" sdrType=""/>
+    <PART partNumber="01N0T" description="INFO,NO 2ND HDD" partType="INFO" sdrType=""/>
+    <PART partNumber="FKHGT" description="MOD,INFO,NO 2ND HDD" partType="OTHER" sdrType=""/>
+    <PART partNumber="01N0T" description="INFO,NO 2ND HDD" partType="INFO" sdrType=""/>
+    <PART partNumber="P1YHW" description="MOD,THRM,PAD,20X20X5.25,SFF,D9" partType="OTHER" sdrType=""/>
+    <PART partNumber="590FG" description="PAD,THRM,20X20X5.25,SFF,D9/P9" partType="OTHER" sdrType=""/>
+    <PART partNumber="XYGJ3" description="MOD,PNL,FILLER,N-SLIM,ODD,SFF" partType="OTHER" sdrType=""/>
+    <PART partNumber="YGDT9" description="PNL,FILLER,9.5MM,ODD,MT,D10SFF" partType="OTHER" sdrType=""/>
+    <PART partNumber="VPX5R" description="ASSY,SHLD,ODD,SLIM,SFF,D10" partType="OTHER" sdrType=""/>
+    <PART partNumber="RHJ2C" description="MOD,CORD,PWR,10A,2,C13,BCCPPB" partType="OTHER" sdrType=""/>
+    <PART partNumber="74WPV" description="CORD,PWR,250,10A,2,C13,BCCPPB" partType="OTHER" sdrType=""/>
+    <PART partNumber="1Y0Y8" description="MOD,INFO,INTG,GRPHC,DT" partType="OTHER" sdrType=""/>
+    <PART partNumber="4973H" description="INFO,INTG,GRAPHICS" partType="INFO" sdrType=""/>
+    <PART partNumber="KHCK5" description="MOD,INFO,GNRC" partType="OTHER" sdrType=""/>
+    <PART partNumber="W21JJ" description="INFO,GNRC,OEM,TRACKING,PN" partType="INFO" sdrType=""/>
+    <PART partNumber="KHCK5" description="MOD,INFO,GNRC" partType="OTHER" sdrType=""/>
+    <PART partNumber="W21JJ" description="INFO,GNRC,OEM,TRACKING,PN" partType="INFO" sdrType=""/>
+    <PART partNumber="NKR5X" description="MOD,SPKR,MT/SFF,D10/P10" partType="OTHER" sdrType=""/>
+    <PART partNumber="Y19RJ" description="ASSY,SPKR,MT/SFF,D10/P10" partType="OTHER" sdrType=""/>
+    <PART partNumber="T28GJ" description="MOD,RCVR,ANT,EXT,W/BRKT,SF,D12" partType="OTHER" sdrType=""/>
+    <PART partNumber="6JPHH" description="SCR,M2X3.5,WIFI/SSD/DDPE,DF" partType="OTHER" sdrType=""/>
+    <PART partNumber="RMDV7" description="KIT,RCVR,ANT,EXTERNAL,SFF" partType="OTHER" sdrType=""/>
+    <PART partNumber="VHTM2" description="BRKT,FOR M2 WIFI ANTENNA,D12" partType="OTHER" sdrType=""/>
+    <PART partNumber="7MJGK" description="KIT,RCVR,ANT,PUCK,SFF/CFF,D12" partType="OTHER" sdrType=""/>
+    <PART partNumber="WM98G" description="MOD,CRD,NTWK,M2,AX210,WW" partType="OTHER" sdrType=""/>
+    <PART partNumber="4CX88" description="CRD,WRLES,M.2,INTEL,AX210,WW" partType="OTHER" sdrType="network_card">
+      <ATTRIBUTES>
+        <ATTRIBUTE key="deviceid" value="2725"/>
+        <ATTRIBUTE key="model" value="AX210.NGW"/>
+        <ATTRIBUTE key="subsystemid" value="4020"/>
+        <ATTRIBUTE key="subvendorid" value="8086"/>
+        <ATTRIBUTE key="vendor" value="INTEL"/>
+        <ATTRIBUTE key="vendorid" value="8086"/>
+      </ATTRIBUTES>
+    </PART>
+    <PART partNumber="2MGKG" description="LBL,REG,WRLES,AX210,WW" partType="OTHER" sdrType=""/>
+    <PART partNumber="8PMG7" description="MOD-SRV,WRLES,M.2,AX210,VNCMLK" partType="OTHER" sdrType=""/>
+    <PART partNumber="W7WX5" description="SRV,DRVR,WRLES,M2,AX210,VNCMLK" partType="SRV" sdrType=""/>
+    <PART partNumber="PJ9Y3" description="SRV,HTML,WRLES,INTEL,AX210" partType="SRV" sdrType=""/>
+    <PART partNumber="XGC6N" description="SRV,DRVR,WRLES,BT,AX210,VNCMLK" partType="SRV" sdrType=""/>
+    <PART partNumber="C1GGN" description="MOD,MSE,WW,PE,MS116,L,B,EP,DBP" partType="OTHER" sdrType=""/>
+    <PART partNumber="65K5F" description="KIT,MSE,USB,WW,PE,MS116,L,B,EP" partType="OTHER" sdrType=""/>
+    <PART partNumber="1D56J" description="MOD,INFO,NO STAND" partType="OTHER" sdrType=""/>
+    <PART partNumber="RJ3JJ" description="INFO,NO STAND" partType="INFO" sdrType=""/>
+    <PART partNumber="KHCK5" description="MOD,INFO,GNRC" partType="OTHER" sdrType=""/>
+    <PART partNumber="W21JJ" description="INFO,GNRC,OEM,TRACKING,PN" partType="INFO" sdrType=""/>
+    <PART partNumber="RW97R" description="MOD,KYBD,107,BPO,KB216B,P,DBP" partType="OTHER" sdrType=""/>
+    <PART partNumber="13YWC" description="KIT,KYBD,107,BPOR,KB216-B,P" partType="OTHER" sdrType=""/>
+    <PART partNumber="247K3" description="MOD,SW,QFE,W11" partType="OTHER" sdrType=""/>
+    <PART partNumber="V253X" description="INFO,WINDOWS,11" partType="INFO" sdrType=""/>
+    <PART partNumber="1WMF4" description="SRV,OS,DOTNET,INSTALLER,WIN" partType="SRV" sdrType=""/>
+    <PART partNumber="M34D8" description="SRV,SW,DOLBY,AUDIO,CODEC" partType="SRV" sdrType=""/>
+    <PART partNumber="NGC17" description="SRV,WINDOWS,REG,PWR" partType="SRV" sdrType=""/>
+    <PART partNumber="16F8V" description="INFO,RYLTY,W11,DOLBY51,CODEC" partType="INFO" sdrType=""/>
+    <PART partNumber="5R4X8" description="SRV,SW,JUMPSTART,W11" partType="SRV" sdrType=""/>
+    <PART partNumber="5K6H4" description="MOD,SW,W11,MUI,BP/E/F/S" partType="OTHER" sdrType=""/>
+    <PART partNumber="JRV1D" description="SRV,OS,W11,MUI,BP/E/F/S" partType="SRV" sdrType=""/>
+    <PART partNumber="G424J" description="INFO,XTRA-LANG@V,FR" partType="INFO" sdrType=""/>
+    <PART partNumber="T2673" description="SRV,OS,OCA-MARKER" partType="SRV" sdrType=""/>
+    <PART partNumber="J471G" description="SRV,OS,MUI,INSTALLER" partType="SRV" sdrType=""/>
+    <PART partNumber="1037M" description="INFO,XTRA-LANG@V,BPOR" partType="INFO" sdrType=""/>
+    <PART partNumber="G174J" description="INFO,XTRA-LANG@V,ENG" partType="INFO" sdrType=""/>
+    <PART partNumber="0616F" description="INFO,BOOT,GPT,OVERRIDE" partType="INFO" sdrType=""/>
+    <PART partNumber="C858J" description="INFO,XTRA-LANG@V,SPN" partType="INFO" sdrType=""/>
+    <PART partNumber="V253X" description="INFO,WINDOWS,11" partType="INFO" sdrType=""/>
+    <PART partNumber="XP9T9" description="INFO,BOOT,CNTNR,GPT" partType="INFO" sdrType=""/>
+    <PART partNumber="X0601" description="INFO,BYPS,UPTN" partType="INFO" sdrType=""/>
+    <PART partNumber="3H1X0" description="MOD,SW,DPK,W11,PRO" partType="OTHER" sdrType=""/>
+    <PART partNumber="R3G96" description="DPK,W11,PRO" partType="OTHER" sdrType=""/>
+    <PART partNumber="417KX" description="MOD,SW,WIN,EDITION,PRO" partType="OTHER" sdrType=""/>
+    <PART partNumber="GMFF7" description="INFO,WIN,PRO" partType="INFO" sdrType=""/>
+    <PART partNumber="DYXFR" description="MOD,SW,MS,GML,OS,WINDOWS11" partType="OTHER" sdrType=""/>
+    <PART partNumber="85MR7" description="LBL,GML,MS,OS,WINDOWS11" partType="OTHER" sdrType=""/>
+    <PART partNumber="MX962" description="MOD,INFO,NO OS MEDIA" partType="OTHER" sdrType=""/>
+    <PART partNumber="864KE" description="INFO,PLACEHOLDER,PIECE-PART" partType="INFO" sdrType=""/>
+    <PART partNumber="PMPH7" description="MOD,STNG,ME,DISABLE,VENICE MLK" partType="OTHER" sdrType=""/>
+    <PART partNumber="9WK8Y" description="SRV,SW,ME16P1,VENICE MLK" partType="SRV" sdrType=""/>
+    <PART partNumber="NTHW5" description="INFO,RYLTY,ME,DISABLE,VENICE M" partType="INFO" sdrType=""/>
+    <PART partNumber="MDK25" description="INFO,MGMT,INTEL,ME,DISABLE" partType="INFO" sdrType=""/>
+    <PART partNumber="GRNM1" description="MOD,INFO,NO PDVD" partType="OTHER" sdrType=""/>
+    <PART partNumber="864KE" description="INFO,PLACEHOLDER,PIECE-PART" partType="INFO" sdrType=""/>
+    <PART partNumber="Y283D" description="MOD,SW,SMOD,OPTI,NOICPS,GLBL" partType="OTHER" sdrType=""/>
+    <PART partNumber="334CH" description="SRV,SW,APP,SACLIENT" partType="SRV" sdrType=""/>
+    <PART partNumber="44M13" description="INFO,.NET@V,60000,WINDOWS" partType="INFO" sdrType=""/>
+    <PART partNumber="YR2T2" description="SRV,SW,CRRS,MUI" partType="SRV" sdrType=""/>
+    <PART partNumber="C2N45" description="INFO,SW,CRRS,UPDATE" partType="INFO" sdrType=""/>
+    <PART partNumber="0GRTY" description="SRV,SW,EXCAL,WIN-CMPNT,CMRCL" partType="SRV" sdrType=""/>
+    <PART partNumber="G08KV" description="SRV,SW,EXCAL-SOS/DDRE,BASE,CMR" partType="SRV" sdrType=""/>
+    <PART partNumber="GFGV0" description="SRV,SW,DCU,APP" partType="SRV" sdrType=""/>
+    <PART partNumber="CPWK1" description="SRV,SW,DCU,APP,UWP" partType="SRV" sdrType=""/>
+    <PART partNumber="9WV3G" description="INFO,.NET@V,35000,SP1" partType="INFO" sdrType=""/>
+    <PART partNumber="M3C3H" description="INFO,RYLTY,WAVES-MAXX,AUD,PRO" partType="INFO" sdrType=""/>
+    <PART partNumber="NRGNR" description="SRV,SW,APP,STD,DO" partType="SRV" sdrType=""/>
+    <PART partNumber="D3P6N" description="INFO,RYLTY,DTD,COMMERCIAL" partType="INFO" sdrType=""/>
+    <PART partNumber="RHW13" description="SRV,SW,TD" partType="SRV" sdrType=""/>
+    <PART partNumber="1MRP1" description="MOD,DF,LIC,PDF,EDTRAI,V13,COM" partType="OTHER" sdrType=""/>
+    <PART partNumber="PD85Y" description="DPK,HFINK,KT,PDF,ETRAI,V13,COM" partType="OTHER" sdrType=""/>
+    <PART partNumber="87FX7" description="MOD,INFO,SW,RYLTY,ICPS" partType="OTHER" sdrType=""/>
+    <PART partNumber="FXDNV" description="INFO,RYLTY,INTEL,ICPS" partType="INFO" sdrType=""/>
+    <PART partNumber="N3PC0" description="MOD,INFO,NO ANTI-VIRUS SW" partType="OTHER" sdrType=""/>
+    <PART partNumber="T5D0W" description="INFO,NO ANTI-VIRUS SW" partType="INFO" sdrType=""/>
+    <PART partNumber="MTYW0" description="MOD,SW,OFFICE,MUI,FI" partType="OTHER" sdrType=""/>
+    <PART partNumber="HR8X9" description="INFO,WINRE-ADDR,3,GB-PTN" partType="INFO" sdrType=""/>
+    <PART partNumber="7M1KY" description="SRV,SW,OFFICE,OPK" partType="SRV" sdrType=""/>
+    <PART partNumber="YWNR5" description="MOD-SRV,DRVR/APP,IRST,7020" partType="OTHER" sdrType=""/>
+    <PART partNumber="PW53G" description="SRV,DRVR,INTEL,IRST,7020" partType="SRV" sdrType=""/>
+    <PART partNumber="YYJF8" description="MOD,SCR,M2X3.5,SSD/DDPE,OPTI" partType="OTHER" sdrType=""/>
+    <PART partNumber="6JPHH" description="SCR,M2X3.5,WIFI/SSD/DDPE,DF" partType="OTHER" sdrType=""/>
+    <PART partNumber="NX2HK" description="MOD,INFO,INBOUND,IN RGN MFG,DT" partType="OTHER" sdrType=""/>
+    <PART partNumber="17YRP" description="INFO,INBOUND,IN RGN MFG,DT" partType="INFO" sdrType=""/>
+    <PART partNumber="KHCK5" description="MOD,INFO,GNRC" partType="OTHER" sdrType=""/>
+    <PART partNumber="W21JJ" description="INFO,GNRC,OEM,TRACKING,PN" partType="INFO" sdrType=""/>
+    <PART partNumber="KHCK5" description="MOD,INFO,GNRC" partType="OTHER" sdrType=""/>
+    <PART partNumber="W21JJ" description="INFO,GNRC,OEM,TRACKING,PN" partType="INFO" sdrType=""/>
+  </PARTS>
+</CONTAINER>
+
+  </DATACONTAINERS>
+</GCF>
